@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Diet Form</title>
+    <link rel="icon" type="image/jpg" href="images/form.jpg">
+    <link rel="stylesheet" href="diet_form.css">
+
+    <style>
+      .varun img{
+        height: 10%;
+        width: 10%;
+      }
+    </style>
+</head>
+<body>
+    <h1>Diet Form</h1>
+    <form action="Diet_form.php" method="get">
+        <fieldset>
+            <legend>Basic Information</legend>
+            <table>
+                <tr>
+                    <td><label for="fullname">Fullname:</label></td>
+                    <td><input type="text" id="fullname" name="fullname" required></td>
+                </tr>
+                <tr>
+                    <td><label for="age">Age:</label></td>
+                    <td><input type="number" id="age" name="age" required></td>
+                </tr>
+                <tr>
+                    <td>Gender:</td>
+                    <td>
+                        <input type="radio" id="male" name="gender" value="Male">
+                        <label for="male">Male</label>
+                        <input type="radio" id="female" name="gender" value="Female">
+                        <label for="female">Female</label>
+                    </td>
+                </tr>
+                <tr>
+                    <td><label for="height_weight">Height and Weight:</label></td>
+                    <td><input type="text" id="height_weight" name="height_weight"></td>
+                </tr>
+                <tr>
+                    <td><label for="contact">Contact Info:</label></td>
+                    <td><input type="tel" id="contact" name="contact" placeholder="1234567890" pattern="[0-9]{10}"></td>
+                </tr>
+            </table>
+        </fieldset>
+
+        <fieldset>
+            <legend>Medical History</legend>
+            <table>
+                <tr>
+                    <td>Current Health Conditions:</td>
+                    <td>
+                        <input type="checkbox" id="diabetes" name="conditions" value="Diabetes">
+                        <label for="diabetes">Diabetes</label>
+                        <input type="checkbox" id="thyroid" name="conditions" value="Thyroid">
+                        <label for="thyroid">Thyroid</label>
+                        <input type="checkbox" id="pcos" name="conditions" value="PCOS">
+                        <label for="pcos">PCOS</label>
+                    </td>
+                </tr>
+                <tr>
+                    <td><label for="illnesses">Past Illness or Surgeries:</label></td>
+                    <td><input type="text" id="illnesses" name="illnesses"></td>
+                </tr>
+                <tr>
+                    <td><label for="medications">Medications Currently Taken:</label></td>
+                    <td><input type="number" id="medications" name="medications" min="0" max="99"></td>
+                </tr>
+                <tr>
+                    <td><label for="allergies">Allergies:</label></td>
+                    <td><input type="text" id="allergies" name="allergies"></td>
+                </tr>
+            </table>
+        </fieldset>
+
+        <fieldset>
+            <legend>Weekly Meal Planner</legend>
+            <table border="1" cellpadding="5">
+                <caption><strong>Meal Preferences for the Week</strong></caption>
+                <thead>
+                    <tr>
+                        <th>Day</th>
+                        <th>Breakfast</th>
+                        <th>Lunch</th>
+                        <th>Dinner</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Monday</td>
+                        <td><input type="text" name="mon_breakfast" placeholder="e.g., Idli"></td>
+                        <td><input type="text" name="mon_lunch" placeholder="e.g., Rice & Dal"></td>
+                        <td><input type="text" name="mon_dinner" placeholder="e.g., Chapathi"></td>
+                    </tr>
+                    <tr>
+                        <td>Tuesday</td>
+                        <td><input type="text" name="tue_breakfast"></td>
+                        <td><input type="text" name="tue_lunch"></td>
+                        <td><input type="text" name="tue_dinner"></td>
+                    </tr>
+                    <tr>
+                        <td>Wednesday</td>
+                        <td><input type="text" name="wed_breakfast"></td>
+                        <td><input type="text" name="wed_lunch"></td>
+                        <td><input type="text" name="wed_dinner"></td>
+                    </tr>
+                    <tr>
+                        <td>Thursday</td>
+                        <td><input type="text" name="thu_breakfast"></td>
+                        <td><input type="text" name="thu_lunch"></td>
+                        <td><input type="text" name="thu_dinner"></td>
+                    </tr>
+                    <tr>
+                        <td>Friday</td>
+                        <td><input type="text" name="fri_breakfast"></td>
+                        <td><input type="text" name="fri_lunch"></td>
+                        <td><input type="text" name="fri_dinner"></td>
+                    </tr>
+                    <tr>
+                        <td>Saturday</td>
+                        <td><input type="text" name="sat_breakfast"></td>
+                        <td><input type="text" name="sat_lunch"></td>
+                        <td><input type="text" name="sat_dinner"></td>
+                    </tr>
+                    <tr>
+                        <td>Sunday</td>
+                        <td><input type="text" name="sun_breakfast"></td>
+                        <td><input type="text" name="sun_lunch"></td>
+                        <td><input type="text" name="sun_dinner"></td>
+                    </tr>
+                </tbody>
+            </table>
+        </fieldset>
+
+        <fieldset>
+            <legend>Lifestyle</legend>
+            <table>
+                <tr>
+                    <td>Work Type:</td>
+                    <td>
+                        <input type="radio" id="sedentary" name="work_type" value="Sedentary">
+                        <label for="sedentary">Sedentary</label>
+                        <input type="radio" id="moderate" name="work_type" value="Moderate">
+                        <label for="moderate">Moderate</label>
+                        <input type="radio" id="heavy" name="work_type" value="Heavy">
+                        <label for="heavy">Heavy</label>
+                    </td>
+                </tr>
+                <tr>
+                    <td>Exercise Routine:</td>
+                    <td>
+                        <input type="checkbox" id="walking" name="exercise" value="Walking">
+                        <label for="walking">Walking</label>
+                        <input type="checkbox" id="running" name="exercise" value="Running">
+                        <label for="running">Running</label>
+                        <input type="checkbox" id="workouts" name="exercise" value="Workouts">
+                        <label for="workouts">Workouts</label>
+                    </td>
+                </tr>
+                <tr>
+                    <td><label for="sleep">Sleep Pattern:</label></td>
+                    <td><input type="text" id="sleep" name="sleep"></td>
+                </tr>
+                <tr>
+                    <td><label for="water">Water Intake (glasses/day):</label></td>
+                    <td><input type="number" id="water" name="water_intake" min="0" max="99"></td>
+                </tr>
+                <tr>
+                    <td>Habits:</td>
+                    <td>
+                        <input type="checkbox" id="smoking" name="habits" value="Smoking">
+                        <label for="smoking">Smoking</label>
+                        <input type="checkbox" id="alcohol" name="habits" value="Alcohol">
+                        <label for="alcohol">Alcohol</label>
+                    </td>
+                </tr>
+                <tr>
+                    <td>Goals:</td>
+                    <td>
+                        <input type="radio" id="weight_loss" name="goal" value="Weight Loss">
+                        <label for="weight_loss">Weight Loss</label>
+                        <input type="radio" id="weight_gain" name="goal" value="Weight Gain">
+                        <label for="weight_gain">Weight Gain</label>
+                        <input type="radio" id="maintenance" name="goal" value="Maintenance">
+                        <label for="maintenance">Maintenance</label>
+                    </td>
+                </tr>
+            </table>
+        </fieldset>
+        <br>
+        <input type="submit" value="Submit">
+    </form>
+   
+</body>
+</html>

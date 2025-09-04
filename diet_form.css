@@ -1,0 +1,94 @@
+/* General Page */
+body {
+  font-family: Arial, sans-serif;
+  margin: 20px;
+  background: #f8f9fa;
+  color: #333;
+}
+
+/* Heading */
+h1 {
+  text-align: center;
+  color: #2c3e50;
+  margin-bottom: 20px;
+}
+
+/* Form container */
+form {
+  max-width: 900px;
+  margin: auto;
+  background: #fff;
+  padding: 20px 30px;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
+}
+
+/* Fieldsets */
+fieldset {
+  border: 2px solid #3498db;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  padding: 15px;
+}
+legend {
+  font-weight: bold;
+  color: #3498db;
+}
+
+/* Tables inside form */
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+td {
+  padding: 8px 10px;
+  vertical-align: middle;
+}
+
+/* Input styling */
+input[type="text"],
+input[type="number"],
+input[type="tel"] {
+  width: 95%;
+  padding: 6px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+}
+input[type="radio"],
+input[type="checkbox"] {
+  margin-right: 6px;
+}
+
+/* Weekly meal planner table */
+table[border="1"] {
+  border: 1px solid #ccc;
+}
+table[border="1"] th,
+table[border="1"] td {
+  border: 1px solid #ccc;
+  text-align: center;
+  padding: 6px;
+}
+caption {
+  margin-bottom: 8px;
+  font-weight: bold;
+  color: #2c3e50;
+}
+
+/* Submit button */
+input[type="submit"] {
+  display: block;
+  margin: auto;
+  padding: 10px 20px;
+  background: #3498db;
+  border: none;
+  border-radius: 8px;
+  color: #fff;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+input[type="submit"]:hover {
+  background: #2c80b9;
+}
